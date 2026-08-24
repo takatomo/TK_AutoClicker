@@ -1,0 +1,2 @@
+// このファイルを Local.xcconfig としてコピーし、Xcodeで表示されるTeam IDを指定します。
+DEVELOPMENT_TEAM = YOUR_TEAM_ID

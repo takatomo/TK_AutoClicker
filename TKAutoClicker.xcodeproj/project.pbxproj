@@ -1,0 +1,405 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B10000000000000000000001 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000001 /* Models.swift */; };
+		B10000000000000000000002 /* ColorMatcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000002 /* ColorMatcher.swift */; };
+		B10000000000000000000003 /* AutomationController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000003 /* AutomationController.swift */; };
+		B10000000000000000000004 /* SettingsRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000004 /* SettingsRepository.swift */; };
+		B10000000000000000000005 /* PixelColorExtractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000005 /* PixelColorExtractor.swift */; };
+		B10000000000000000000006 /* DisplayTopology.swift in Sources */ = {isa = PBXBuildFile; fileRef = D00000000000000000000001 /* DisplayTopology.swift */; };
+		B10000000000000000000007 /* MacScreenSampler.swift in Sources */ = {isa = PBXBuildFile; fileRef = D00000000000000000000002 /* MacScreenSampler.swift */; };
+		B10000000000000000000008 /* MacPermissionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = D00000000000000000000003 /* MacPermissionManager.swift */; };
+		B10000000000000000000009 /* MacEventEmitter.swift in Sources */ = {isa = PBXBuildFile; fileRef = D00000000000000000000004 /* MacEventEmitter.swift */; };
+		B1000000000000000000000A /* HotKeyManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = D00000000000000000000005 /* HotKeyManager.swift */; };
+		B1000000000000000000000B /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D00000000000000000000006 /* AppModel.swift */; };
+		B1000000000000000000000C /* KeyRecorderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D00000000000000000000007 /* KeyRecorderView.swift */; };
+		B1000000000000000000000D /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D00000000000000000000008 /* SettingsView.swift */; };
+		B1000000000000000000000E /* MenuBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D00000000000000000000009 /* MenuBarView.swift */; };
+		B1000000000000000000000F /* TKAutoClickerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0000000000000000000000A /* TKAutoClickerApp.swift */; };
+		B10000000000000000000010 /* MacApplicationTargetResolver.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0000000000000000000000B /* MacApplicationTargetResolver.swift */; };
+		B20000000000000000000001 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000001 /* Models.swift */; };
+		B20000000000000000000002 /* ColorMatcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000002 /* ColorMatcher.swift */; };
+		B20000000000000000000003 /* AutomationController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000003 /* AutomationController.swift */; };
+		B20000000000000000000004 /* SettingsRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000004 /* SettingsRepository.swift */; };
+		B20000000000000000000005 /* PixelColorExtractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00000000000000000000005 /* PixelColorExtractor.swift */; };
+		B20000000000000000000006 /* ModelsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E00000000000000000000001 /* ModelsTests.swift */; };
+		B20000000000000000000007 /* SettingsRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E00000000000000000000002 /* SettingsRepositoryTests.swift */; };
+		B20000000000000000000008 /* AutomationControllerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E00000000000000000000003 /* AutomationControllerTests.swift */; };
+		B20000000000000000000009 /* MacEventEmitter.swift in Sources */ = {isa = PBXBuildFile; fileRef = D00000000000000000000004 /* MacEventEmitter.swift */; };
+		B2000000000000000000000A /* MacEventEmitterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E00000000000000000000004 /* MacEventEmitterTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A00000000000000000000004 /* TK AutoClicker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "TK AutoClicker.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		A00000000000000000000005 /* TKAutoClickerCoreTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TKAutoClickerCoreTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C00000000000000000000001 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		C00000000000000000000002 /* ColorMatcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorMatcher.swift; sourceTree = "<group>"; };
+		C00000000000000000000003 /* AutomationController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AutomationController.swift; sourceTree = "<group>"; };
+		C00000000000000000000004 /* SettingsRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsRepository.swift; sourceTree = "<group>"; };
+		C00000000000000000000005 /* PixelColorExtractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PixelColorExtractor.swift; sourceTree = "<group>"; };
+		D00000000000000000000001 /* DisplayTopology.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DisplayTopology.swift; sourceTree = "<group>"; };
+		D00000000000000000000002 /* MacScreenSampler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacScreenSampler.swift; sourceTree = "<group>"; };
+		D00000000000000000000003 /* MacPermissionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacPermissionManager.swift; sourceTree = "<group>"; };
+		D00000000000000000000004 /* MacEventEmitter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacEventEmitter.swift; sourceTree = "<group>"; };
+		D00000000000000000000005 /* HotKeyManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotKeyManager.swift; sourceTree = "<group>"; };
+		D00000000000000000000006 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		D00000000000000000000007 /* KeyRecorderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyRecorderView.swift; sourceTree = "<group>"; };
+		D00000000000000000000008 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		D00000000000000000000009 /* MenuBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarView.swift; sourceTree = "<group>"; };
+		D0000000000000000000000A /* TKAutoClickerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TKAutoClickerApp.swift; sourceTree = "<group>"; };
+		D0000000000000000000000B /* MacApplicationTargetResolver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacApplicationTargetResolver.swift; sourceTree = "<group>"; };
+		E00000000000000000000001 /* ModelsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelsTests.swift; sourceTree = "<group>"; };
+		E00000000000000000000002 /* SettingsRepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsRepositoryTests.swift; sourceTree = "<group>"; };
+		E00000000000000000000003 /* AutomationControllerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AutomationControllerTests.swift; sourceTree = "<group>"; };
+		E00000000000000000000004 /* MacEventEmitterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacEventEmitterTests.swift; sourceTree = "<group>"; };
+		F00000000000000000000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		F00000000000000000000002 /* Base.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Base.xcconfig; sourceTree = "<group>"; };
+		F00000000000000000000003 /* Local.xcconfig.example */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Local.xcconfig.example; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A00000000000000000000009 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A0000000000000000000000C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A00000000000000000000002 = {
+			isa = PBXGroup;
+			children = (
+				G00000000000000000000001 /* Sources */,
+				G00000000000000000000004 /* Tests */,
+				G00000000000000000000005 /* Resources */,
+				G00000000000000000000006 /* Config */,
+				A00000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A00000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000004 /* TK AutoClicker.app */,
+				A00000000000000000000005 /* TKAutoClickerCoreTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		G00000000000000000000001 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				G00000000000000000000002 /* TKAutoClickerCore */,
+				G00000000000000000000003 /* TKAutoClickerApp */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		G00000000000000000000002 /* TKAutoClickerCore */ = {
+			isa = PBXGroup;
+			children = (
+				C00000000000000000000001 /* Models.swift */,
+				C00000000000000000000002 /* ColorMatcher.swift */,
+				C00000000000000000000003 /* AutomationController.swift */,
+				C00000000000000000000004 /* SettingsRepository.swift */,
+				C00000000000000000000005 /* PixelColorExtractor.swift */,
+			);
+			path = TKAutoClickerCore;
+			sourceTree = "<group>";
+		};
+		G00000000000000000000003 /* TKAutoClickerApp */ = {
+			isa = PBXGroup;
+			children = (
+				D0000000000000000000000A /* TKAutoClickerApp.swift */,
+				D00000000000000000000006 /* AppModel.swift */,
+				D00000000000000000000009 /* MenuBarView.swift */,
+				D00000000000000000000008 /* SettingsView.swift */,
+				D00000000000000000000007 /* KeyRecorderView.swift */,
+				D00000000000000000000001 /* DisplayTopology.swift */,
+				D00000000000000000000002 /* MacScreenSampler.swift */,
+				D00000000000000000000003 /* MacPermissionManager.swift */,
+				D00000000000000000000004 /* MacEventEmitter.swift */,
+				D0000000000000000000000B /* MacApplicationTargetResolver.swift */,
+				D00000000000000000000005 /* HotKeyManager.swift */,
+			);
+			path = TKAutoClickerApp;
+			sourceTree = "<group>";
+		};
+		G00000000000000000000004 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				E00000000000000000000001 /* ModelsTests.swift */,
+				E00000000000000000000002 /* SettingsRepositoryTests.swift */,
+				E00000000000000000000003 /* AutomationControllerTests.swift */,
+				E00000000000000000000004 /* MacEventEmitterTests.swift */,
+			);
+			path = Tests/TKAutoClickerCoreTests;
+			sourceTree = SOURCE_ROOT;
+		};
+		G00000000000000000000005 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				F00000000000000000000001 /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		G00000000000000000000006 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				F00000000000000000000002 /* Base.xcconfig */,
+				F00000000000000000000003 /* Local.xcconfig.example */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A00000000000000000000006 /* TKAutoClicker */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C00000000000000000000112 /* Build configuration list for PBXNativeTarget "TKAutoClicker" */;
+			buildPhases = (
+				A00000000000000000000008 /* Sources */,
+				A00000000000000000000009 /* Frameworks */,
+				A0000000000000000000000A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TKAutoClicker;
+			productName = TKAutoClicker;
+			productReference = A00000000000000000000004 /* TK AutoClicker.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A00000000000000000000007 /* TKAutoClickerCoreTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C00000000000000000000122 /* Build configuration list for PBXNativeTarget "TKAutoClickerCoreTests" */;
+			buildPhases = (
+				A0000000000000000000000B /* Sources */,
+				A0000000000000000000000C /* Frameworks */,
+				A0000000000000000000000D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TKAutoClickerCoreTests;
+			productName = TKAutoClickerCoreTests;
+			productReference = A00000000000000000000005 /* TKAutoClickerCoreTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A00000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					A00000000000000000000006 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					A00000000000000000000007 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = C00000000000000000000102 /* Build configuration list for PBXProject "TKAutoClicker" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A00000000000000000000002;
+			productRefGroup = A00000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A00000000000000000000006 /* TKAutoClicker */,
+				A00000000000000000000007 /* TKAutoClickerCoreTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A0000000000000000000000A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A0000000000000000000000D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A00000000000000000000008 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B10000000000000000000001 /* Models.swift in Sources */,
+				B10000000000000000000002 /* ColorMatcher.swift in Sources */,
+				B10000000000000000000003 /* AutomationController.swift in Sources */,
+				B10000000000000000000004 /* SettingsRepository.swift in Sources */,
+				B10000000000000000000005 /* PixelColorExtractor.swift in Sources */,
+				B10000000000000000000006 /* DisplayTopology.swift in Sources */,
+				B10000000000000000000007 /* MacScreenSampler.swift in Sources */,
+				B10000000000000000000008 /* MacPermissionManager.swift in Sources */,
+				B10000000000000000000009 /* MacEventEmitter.swift in Sources */,
+				B1000000000000000000000A /* HotKeyManager.swift in Sources */,
+				B1000000000000000000000B /* AppModel.swift in Sources */,
+				B1000000000000000000000C /* KeyRecorderView.swift in Sources */,
+				B1000000000000000000000D /* SettingsView.swift in Sources */,
+				B1000000000000000000000E /* MenuBarView.swift in Sources */,
+				B1000000000000000000000F /* TKAutoClickerApp.swift in Sources */,
+				B10000000000000000000010 /* MacApplicationTargetResolver.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A0000000000000000000000B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B20000000000000000000001 /* Models.swift in Sources */,
+				B20000000000000000000002 /* ColorMatcher.swift in Sources */,
+				B20000000000000000000003 /* AutomationController.swift in Sources */,
+				B20000000000000000000004 /* SettingsRepository.swift in Sources */,
+				B20000000000000000000005 /* PixelColorExtractor.swift in Sources */,
+				B20000000000000000000006 /* ModelsTests.swift in Sources */,
+				B20000000000000000000007 /* SettingsRepositoryTests.swift in Sources */,
+				B20000000000000000000008 /* AutomationControllerTests.swift in Sources */,
+				B20000000000000000000009 /* MacEventEmitter.swift in Sources */,
+				B2000000000000000000000A /* MacEventEmitterTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		C00000000000000000000100 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F00000000000000000000002 /* Base.xcconfig */;
+			buildSettings = {
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+			};
+			name = Debug;
+		};
+		C00000000000000000000101 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F00000000000000000000002 /* Base.xcconfig */;
+			buildSettings = {
+				COPY_PHASE_STRIP = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		C00000000000000000000110 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.takatomo.TKAutoClicker;
+				PRODUCT_NAME = "TK AutoClicker";
+			};
+			name = Debug;
+		};
+		C00000000000000000000111 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.takatomo.TKAutoClicker;
+				PRODUCT_NAME = "TK AutoClicker";
+			};
+			name = Release;
+		};
+		C00000000000000000000120 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.takatomo.TKAutoClickerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		C00000000000000000000121 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.takatomo.TKAutoClickerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C00000000000000000000102 /* Build configuration list for PBXProject "TKAutoClicker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C00000000000000000000100 /* Debug */,
+				C00000000000000000000101 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C00000000000000000000112 /* Build configuration list for PBXNativeTarget "TKAutoClicker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C00000000000000000000110 /* Debug */,
+				C00000000000000000000111 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C00000000000000000000122 /* Build configuration list for PBXNativeTarget "TKAutoClickerCoreTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C00000000000000000000120 /* Debug */,
+				C00000000000000000000121 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A00000000000000000000001 /* Project object */;
+}
