@@ -45,13 +45,14 @@ cp Config/Local.xcconfig.example Config/Local.xcconfig
 open TKAutoClicker.xcodeproj
 ```
 
-署名を伴わないソースのコンパイル確認にはSwift Packageも利用できます。
+Ghosttyなどのターミナルから設定画面を確認するには、リポジトリのルートでSwift Package版をビルドして直接起動します。
 
 ```sh
 swift build
+.build/debug/TKAutoClicker
 ```
 
-このコマンドが生成する実行ファイルは通常の `.app` bundleではないため、権限を含む動作確認にはXcodeから起動したアプリを使用してください。
+メニューバーから「設定…」を開き、「送出するイベント」の種類を「キー」にして「送出キー」欄をクリックし、使いたいキーを押します。「開始・停止」と「座標と色の取得」には修飾キー付きの組み合わせを入力します。直接起動した版とXcodeの `.app` 版では設定の保存先が異なります。権限を含む動作確認にはXcodeから起動したアプリを使用してください。
 
 ## 使い方
 
